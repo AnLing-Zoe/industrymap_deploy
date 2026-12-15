@@ -1,1 +1,1 @@
-{"framework":"none","functions":{"api/*.js":{"includeFiles":"data/**"}}}
+{"functions":{"api/*.js":{"includeFiles":"data/**"}}}
